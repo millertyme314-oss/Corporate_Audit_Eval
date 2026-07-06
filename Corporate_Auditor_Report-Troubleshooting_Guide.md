@@ -1,4 +1,4 @@
-# CAPSTONE Lab 3 – Corporate_Auditor_Report (Troubleshooting Guide)
+# Corporate_Auditor_Report (Troubleshooting Guide)
 
 ### Auditor
 
